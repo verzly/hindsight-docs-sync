@@ -90,13 +90,15 @@ The app is installed from `verzly/autark-marketplace`. Autark downloads the bina
 
 ## Build
 
+`mise install` installs [mbx](https://mr-boxington.jdx.dev), which shares Cargo build caches; the tasks below run Cargo through it.
+
 ```sh
 mise run build      # target/release/hindsight-docs-sync.exe
 mise run test
 mise run clippy
 ```
 
-A `v*` tag builds the Windows binary and publishes `hindsight-docs-sync.exe` to the GitHub release. Autark installs it with `bin`, so the asset name is the only one the installer sees.
+Versions use CalVer (`YYYY.MM.PATCH`, for example `2026.11.0`). A `v*` tag builds the Windows binary and publishes `hindsight-docs-sync.exe` to the GitHub release. Autark installs it with `bin`, so the asset name is the only one the installer sees.
 
 ## License
 

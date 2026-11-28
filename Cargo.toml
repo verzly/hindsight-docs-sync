@@ -1,6 +1,6 @@
 [package]
 name = "hindsight-docs-sync"
-version = "1.0.0"
+version = "2026.11.0"
 edition = "2021"
 license = "MIT"
 description = "Download documentation sources and sync them into a Hindsight knowledge bank"

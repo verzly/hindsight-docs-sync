@@ -1,5 +1,6 @@
 [tools]
-rust = "stable"
+rust = { version = "stable", mr_boxington = true }
+mr-boxington = "latest"
 pandoc = "3"
 
 [tasks.start]
