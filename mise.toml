@@ -1,0 +1,51 @@
+[tools]
+rust = "stable"
+pandoc = "3"
+
+[tasks.start]
+description = "Download documentation, then sync it to the bank"
+run = "cargo run --release -- start"
+
+[tasks.download]
+description = "Download and convert documentation sources"
+run = "cargo run --release -- download"
+
+[tasks.sync]
+description = "Upload the downloaded snapshot to the bank"
+run = "cargo run --release -- sync"
+
+[tasks.preview]
+description = "Validate the snapshot without calling the API"
+run = "cargo run --release -- sync --dry-run"
+
+[tasks.check]
+description = "Check the toolchain and the Rust source"
+run = [
+  "git --version",
+  "pandoc --version",
+  "cargo check --all-targets",
+]
+
+[tasks.test]
+description = "Run all tests"
+run = "cargo test --all-targets"
+
+[tasks.fmt]
+description = "Format Rust source files"
+run = "cargo fmt --all"
+
+[tasks."fmt:check"]
+description = "Check Rust source formatting"
+run = "cargo fmt --all -- --check"
+
+[tasks.clippy]
+description = "Run Rust lint checks"
+run = "cargo clippy --all-targets -- -D warnings"
+
+[tasks.build]
+description = "Build the release binary"
+run = "cargo build --release"
+
+[tasks.clean]
+description = "Remove Cargo build artifacts"
+run = "cargo clean"

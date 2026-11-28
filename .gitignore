@@ -1,0 +1,10 @@
+target/
+.bin/
+.env
+.cache/
+documents/
+builtin-sources.json
+sources.json
+custom/*
+!custom/README.md
+.planning/
