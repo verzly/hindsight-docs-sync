@@ -72,7 +72,7 @@ pub struct Args {
         global = true,
         long,
         env = "HINDSIGHT_URL",
-        default_value = "http://localhost:8888"
+        default_value = "http://127.0.0.1:8890"
     )]
     pub url: String,
 

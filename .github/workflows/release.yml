@@ -21,9 +21,8 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           $tag = "${{ github.ref_name }}"
-          Copy-Item target/release/hindsight-docs-sync.exe hindsight-docs-sync_windows_amd64.exe
           gh release view $tag 2>$null
           if ($LASTEXITCODE -ne 0) {
             gh release create $tag --generate-notes
           }
-          gh release upload $tag hindsight-docs-sync_windows_amd64.exe --clobber
+          gh release upload $tag target/release/hindsight-docs-sync.exe --clobber

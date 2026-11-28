@@ -70,7 +70,7 @@ A failed batch is retried one document at a time, so one oversized or broken fil
 | Option | Default | Meaning |
 | --- | --- | --- |
 | `--data-dir` | `.` | Snapshot, cache and source lists. |
-| `--url` | `http://localhost:8888` | Hindsight API base URL. |
+| `--url` | `http://127.0.0.1:8890` | Hindsight API base URL. |
 | `--bank` | `docs` | Knowledge bank id; created when missing. |
 | `--workers` | `4` | Parallel conversion workers (1-32). |
 | `--timeout` | `900` | HTTP timeout in seconds. |
@@ -96,7 +96,7 @@ mise run test
 mise run clippy
 ```
 
-A `v*` tag builds the Windows binary and publishes `hindsight-docs-sync_windows_amd64.exe` to the GitHub release.
+A `v*` tag builds the Windows binary and publishes `hindsight-docs-sync.exe` to the GitHub release. Autark installs it with `bin`, so the asset name is the only one the installer sees.
 
 ## License
 
